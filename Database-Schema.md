@@ -1,6 +1,7 @@
 
 [image](https://github.com/gabriellaguerre/inventory-project/assets/51093596/850b4609-907a-4870-b313-cc80d25995e7)
 
+# Database Schema
 
 ## `users`
 
