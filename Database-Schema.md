@@ -1,5 +1,5 @@
 
-![image](https://github.com/gabriellaguerre/inventory-project/assets/51093596/0d0fdf6e-07d6-49a0-bda3-2f0baf4e7990)
+[image](https://github.com/gabriellaguerre/inventory-project/assets/51093596/0d0fdf6e-07d6-49a0-bda3-2f0baf4e7990)
 
 
 # **Database Schema**
