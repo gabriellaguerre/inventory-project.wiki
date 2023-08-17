@@ -75,7 +75,7 @@
 ### Create Suppliers
 
 * As a logged in Admin user, I want to be able to add new suppliers for items.
-  * When I'm on the `/items` or `/items/:itemId`  page:
+  * When I'm on the `/items`, `/items/:itemId` or `/suppliers` page:
     * I can create and submit a new supplier.
       * So that I can have a list of suppliers that offer the same type of item.
 
@@ -88,14 +88,14 @@
 ### Updating Suppliers
 
 * As a logged in Admin user, I want to be able to edit suppliers by clicking an Edit button associated with the supplier on the item that supplier appears.
-  * When I'm on the `/items`, `/items/:itemId`, or `/users/:userId/suppliers` pages:
+  * When I'm on the `/suppliers`, `/suppliers/:supplierId`, `/items/:itemId`, or `/users/:userId/suppliers` pages:
     * I can click "Edit" to make permanent changes to suppliers I have created.
       * So that I can fix any errors I make in the supplier's data.
 
 ### Deleting Suppliers
 
 * As a logged in Admin user, I want to be able to delete suppliers by clicking a Delete button associated with the supplier on the item that supplier appears.
-  * When I'm on the `/items`, `/items/:itemId`, or `/users/:userId/suppliers` pages:
+  * When I'm on the `/suppliers`, `/suppliers/:supplierId`, `/items/:itemId`, or `/users/:userId/suppliers` pages:
     * I can click "Delete" to permanently delete a supplier I have created.
       * So that I can easily remove suppliers I no longer want.
 
