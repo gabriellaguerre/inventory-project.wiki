@@ -1,5 +1,5 @@
 
-![image](https://github.com/gabriellaguerre/inventory-project/assets/51093596/000a7c1e-d141-47f2-9dc6-b2313c1bf958)
+![Ivy DB Schema](https://github.com/gabriellaguerre/inventory-project/assets/51093596/c87abbaa-5276-446a-9f74-ff87ed7808bc)
 
 # Database Schema
 
@@ -80,7 +80,7 @@
 * `userId` references `users` table
 * `itemId` references `items` table
 
-## `requests_items`
+## `request_items`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -108,7 +108,7 @@
 * `purchase_orderId` references `purchase_orders` table
 * `itemId` references `items` table
 
-## `suppliers_items`
+## `supplier_items`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
