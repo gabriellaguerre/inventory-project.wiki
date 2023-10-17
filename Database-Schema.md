@@ -80,4 +80,31 @@
 * `userId` references `users` table
 * `itemId` references `items` table
 
+## `requests_items`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| quantity      | integer   | not null                       |
+| request       | integer   | not null, foreign key          |
+| itemId        | integer   | not null, foreign key          |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
+* `requestId` references `requests` table
+* `itemId` references `items` table
+
+## `purchase_orders_items`
+
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| id                 | integer   | not null, primary key          |
+| quantity           | integer   | not null                       |
+| purchase_orderId   | integer   | not null, foreign key          |
+| itemId             | integer   | not null, foreign key          |
+| created_at         | datetime  | not null                       |
+| updated_at         | datetime  | not null                       |
+
+* `purchase_orderId` references `purchase_orders` table
+* `itemId` references `items` table
 
