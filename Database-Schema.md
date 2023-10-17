@@ -108,3 +108,14 @@
 * `purchase_orderId` references `purchase_orders` table
 * `itemId` references `items` table
 
+## `suppliers_items`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |                      |
+| supplier_id   | integer   | not null, foreign key          |
+| item_id       | integer   | not null, foreign key          |
+
+* `supplier_id` references `suppliers` table
+* `item_id` references `items` table
+
