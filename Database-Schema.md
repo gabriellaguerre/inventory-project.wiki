@@ -94,7 +94,7 @@
 * `requestId` references `requests` table
 * `itemId` references `items` table
 
-## `purchase_orders_items`
+## `purchase_order_items`
 
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
